@@ -1,0 +1,141 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General Styles */
+body {
+    background-color: #111;
+    color: #f1f1f1;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 2rem;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Sections */
+section {
+    margin-bottom: 3rem;
+}
+
+/* Contact */
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Summary */
+.summary {
+    text-align: center;
+    font-size: 1.3rem;
+    font-style: italic;
+    margin: 2rem 0;
+}
+
+/* Skills */
+.skills h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skills-grid div {
+    background: #1f1f1f;
+    border: 1px solid #333;
+    padding: 0.8rem;
+    text-align: center;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.skills-grid div:hover {
+    background: #333;
+}
+
+/* Projects */
+.projects h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.project {
+    background: #1a1a1a;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.project h3 {
+    margin-bottom: 0.5rem;
+    color: #00bcd4;
+}
+
+.project p {
+    margin-bottom: 0.5rem;
+}
+
+.project ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.project li {
+    background: #222;
+    padding: 0.5rem;
+    border-radius: 6px;
+    margin: 0.3rem 0;
+}
+
+/* Certifications */
+.certifications h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.certifications ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.certifications li {
+    background: #1f1f1f;
+    padding: 0.8rem;
+    margin: 0.4rem 0;
+    border-radius: 8px;
+}
+
+body {
+    background-color: #7f7f7f;
+    font-family: sans-serif;
+}
+
+.intro-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+
+.my-name {
+    font-size: 40px;
+}
+
+.email-phone-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    font-size: 20px;
+}
